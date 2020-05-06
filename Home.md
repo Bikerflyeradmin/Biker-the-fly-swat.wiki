@@ -1,6 +1,6 @@
 ## Welcome to the Biker-the-fly-swat wiki!
 
-Grretings!  My name is Daniel Perley and I am trying to create a seamless integration of a wordpress site (BikerFlyer.com) with Firebase Realtime Database for displaying all Buddypress(Youzer), Woocommerce, Dokan, and Wordpress Data inside a native mobile App developed using Sketchware, an open-source pocket Android Studio. Sanjeev Kumar(sanjeevk4571@gmail.com) is contributing to the native app development.
+Greetings!  My name is Daniel Perley and I am trying to create a seamless integration of a wordpress site (BikerFlyer.com) with Firebase Realtime Database for displaying all Buddypress(Youzer), Woocommerce, Dokan, and Wordpress Data inside a native mobile App developed using Sketchware, an open-source pocket Android Studio. Sanjeev Kumar(sanjeevk4571@gmail.com) is contributing to the native app development.
 
 The concept is based on, and  we will be relying primarily upon the work of Dale Nguyen (https://github.com/dalenguyen) and his Integrate Firebase Plugin (https://github.com/dalenguyen/firebase-wordpress-plugin) and Firebase CLoud Functions Helper Plugin (https://github.com/dalenguyen/firebase-functions-helper).
 
